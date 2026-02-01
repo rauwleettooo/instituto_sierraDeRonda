@@ -1,0 +1,241 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* Navegación */
+.barra-navegacion {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), transparent);
+    height: 80px; 
+}
+
+.marca-nav img {
+    margin-top: 10px;
+    height: 100%;    
+    max-height: 180px;
+    width: auto;     
+}
+
+.marca-nav {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.enlaces-nav {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+
+.enlaces-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.enlaces-nav a:hover {
+    color: #f0a500;
+    
+}
+
+/* Hero */
+.portada {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.fondo-portada {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.6);
+}
+
+.contenido-portada {
+    max-width: 800px;
+    padding: 2rem;
+    animation: aparecerArriba 1.5s ease-out;
+}
+
+.cita {
+    font-size: 2rem;
+    font-weight: 300;
+    font-style: italic;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    line-height: 1.4;
+}
+
+.autor {
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    margin-top: 1rem;
+    display: block;
+}
+
+/* Animaciones */
+@keyframes aparecerArriba {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Diseño Responsivo */
+@media (max-width: 768px) {
+    .cita {
+        font-size: 1.5rem;
+    }
+
+    .autor {
+        font-size: 1.2rem;
+    }
+
+    .barra-navegacion {
+        flex-direction: column;
+        gap: 1rem;
+        background: rgba(0, 0, 0, 0.8);
+    }
+}
+
+/* Estilos de Sección  */
+.cabecera-pagina {
+    background-color: #2c3e50;
+    color: white;
+    padding: 8rem 2rem 4rem;
+    text-align: center;
+}
+
+.contenedor-seccion {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+.titulo-seccion {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 3rem;
+    text-align: center;
+    position: relative;
+}
+
+.titulo-seccion::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #f0a500;
+    margin: 1rem auto 0;
+}
+
+.subtitulo-seccion {
+    font-size: 1.8rem;
+    color: #34495e;
+    margin: 3rem 0 1.5rem;
+    border-left: 5px solid #f0a500;
+    padding-left: 1rem;
+}
+
+.galeria-rejilla {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.titulo-tarjeta {
+    padding: 1rem;
+    text-align: center;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.contenido-texto {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 2rem;
+    text-align: justify;
+}
+
+.rejilla-ubicacion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+@media (max-width: 768px) {
+    .rejilla-ubicacion {
+        grid-template-columns: 1fr;
+    }
+}
+
+.logo {
+    height: 200px; 
+    width: auto;   
+}

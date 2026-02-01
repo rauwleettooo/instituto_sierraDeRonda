@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oferta Educativa - Nuestro Instituto</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        
+        .barra-navegacion {
+            background: #2c3e50;
+            position: relative;
+        }
+
+        
+        #eso .galeria-rejilla {
+            grid-template-columns: 1fr;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        
+        .tarjeta div:nth-of-type(2) {
+            padding: 1.5rem;
+        }
+
+        
+        #eso .tarjeta div:nth-of-type(2) {
+            padding: 2rem;
+        }
+
+        
+        #eso h3,
+        .tarjeta h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .tarjeta h4 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        
+        #eso .tarjeta ul {
+            list-style-type: disc;
+            margin-left: 2rem;
+            margin-bottom: 1.5rem;
+            color: #555;
+        }
+
+        .tarjeta p,
+        .tarjeta .contenido-texto {
+            color: #555;
+        }
+
+        .tarjeta p[style*="font-size: 0.9rem"], 
+        .tarjeta p.small {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        
+        #bachillerato .contenido-texto {
+            text-align: center;
+        }
+
+        /* Footer (antes inline) */
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="barra-navegacion">
+        <a href="index.html" class="marca-nav">
+    <img src="img/logo1.png" alt="Logo IES Sierra de Ronda" class="logo">
+</a>
+        <ul class="enlaces-nav">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="centro.html">El Centro</a></li>
+            <li><a href="oferta.html">Oferta Educativa</a></li>
+            <li><a href="administracion.html">Administración</a></li>
+            <li><a href="orientacion.html">Orientación</a></li>
+            <li><a href="aula_virtual.html">Aula Virtual</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header class="cabecera-pagina">
+        <h1>Oferta Educativa</h1>
+        <p>Formación integral para tu futuro</p>
+    </header>
+
+    <div class="contenedor-seccion">
+
+        <!-- 3.1 ESO -->
+        <section id="eso">
+            <h2 class="titulo-seccion">Educación Secundaria Obligatoria (ESO)</h2>
+            <div class="galeria-rejilla">
+                <div class="tarjeta">
+                    <img src="img/eso.jpg" alt="Estudiantes de ESO">
+                    <div class="titulo-tarjeta">ESO</div>
+                    <div>
+                        <p class="contenido-texto">La Educación Secundaria Obligatoria (ESO) es una etapa educativa
+                            obligatoria y gratuita que completa la educación básica. Consta de cuatro cursos académicos
+                            que se realizan ordinariamente entre los 12 y los 16 años de edad.</p>
+                        <h3>Cursos</h3>
+                        <ul>
+                            <li>1º ESO</li>
+                            <li>2º ESO</li>
+                            <li>3º ESO</li>
+                            <li>4º ESO</li>
+                        </ul>
+                        <h3>Asignaturas Principales</h3>
+                        <p style="color: #555;">Lengua Castellana y Literatura, Matemáticas, Geografía e Historia,
+                            Biología y Geología, Física y Química, Inglés, Educación Física, Tecnología, Música,
+                            Educación Plástica.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3.2 Bachillerato -->
+        <section id="bachillerato">
+            <h2 class="titulo-seccion">Bachillerato</h2>
+            <p class="contenido-texto">Ofrecemos todas las modalidades de Bachillerato para
+                prepararte para la universidad o ciclos formativos de grado superior.</p>
+
+            <div class="galeria-rejilla">
+                <!-- 3.2.1 Artes -->
+                <div class="tarjeta">
+                    <img src="img/bachillerato_artes.jpg" alt="Bachillerato de Artes">
+                    <div class="titulo-tarjeta">Artes</div>
+                    <div>
+                        <p style="margin-bottom: 1rem;">Ideal para estudiantes con inquietudes artísticas y
+                            creativas.</p>
+                        <h4>Asignaturas Específicas</h4>
+                        <p class="small">Fundamentos del Arte, Cultura Audiovisual, Dibujo
+                            Artístico, Diseño.</p>
+                    </div>
+                </div>
+
+                <!-- 3.2.2 Ciencias y Tecnología -->
+                <div class="tarjeta">
+                    <img src="img/bachillerato_ciencias.jpg"
+                        alt="Bachillerato de Ciencias y Tecnología">
+                    <div class="titulo-tarjeta">Ciencias y Tecnología</div>
+                    <div>
+                        <p style="margin-bottom: 1rem;">Dirigido a alumnos interesados en el mundo
+                            científico, tecnológico y de la salud.</p>
+                        <h4>Asignaturas Específicas</h4>
+                        <p class="small">Matemáticas, Física, Química, Biología, Dibujo
+                            Técnico.</p>
+                    </div>
+                </div>
+
+                <!-- 3.2.3 General -->
+                <div class="tarjeta">
+                    <img src="img/bachillerato_general.jpg" alt="Bachillerato General">
+                    <div class="titulo-tarjeta">General</div>
+                    <div>
+                        <p style="margin-bottom: 1rem;">Una opción flexible para quienes buscan una
+                            formación amplia y versátil.</p>
+                        <h4>Asignaturas Específicas</h4>
+                        <p class="small">Matemáticas Generales, Ciencias Generales, Economía,
+                            Emprendimiento.</p>
+                    </div>
+                </div>
+
+                <!-- 3.2.4 Humanidades y Ciencias Sociales -->
+                <div class="tarjeta">
+                    <img src="img/bachillerato_humanidades.jpg"
+                        alt="Bachillerato de Humanidades y Ciencias Sociales">
+                    <div class="titulo-tarjeta">Humanidades y CCSS</div>
+                    <div>
+                        <p style="margin-bottom: 1rem;">Para estudiantes interesados en las letras, la
+                            historia, la economía y la sociedad.</p>
+                        <h4>Asignaturas Específicas</h4>
+                        <p class="small">Latín, Griego, Economía, Historia del Mundo
+                            Contemporáneo, Literatura Universal.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+    <footer>
+        <p>IES Sierra de Ronda</p>
+        <p>Ronda, Málaga</p>
+    </footer>
+
+</body>
+
+</html>

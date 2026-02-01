@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orientación - Nuestro Instituto</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* Nav */
+        .barra-navegacion {
+            background: #2c3e50;
+            position: relative;
+        }
+
+        
+
+        .contenido-texto.texto-centrado,
+        .contenido-texto.con-centrado {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        
+        .tarjeta div:nth-of-type(2) {
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .tarjeta div:nth-of-type(2) p {
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .tarjeta div:nth-of-type(2) p:last-child {
+            font-size: 0.9rem;
+            color: #2c3e50;
+            font-weight: bold;
+        }
+
+        
+        .grid-estudios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        
+        #estudios .grid-column > div {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 8px;
+        }
+
+        
+        #estudios .grid-column > div:first-child {
+            border-left: 4px solid #2c3e50;
+        }
+
+        
+        #estudios .grid-column > div:last-child {
+            border-left: 4px solid #d4af37;
+        }
+
+        
+        #estudios .grid-column h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        #estudios .grid-column ul {
+            list-style-type: disc;
+            margin-left: 1.5rem;
+            color: #555;
+        }
+
+        
+        #estudios {
+            margin-top: 4rem;
+        }
+
+        
+        #salidas {
+            margin-top: 4rem;
+        }
+
+        
+        #salidas .contenido-texto ul {
+            list-style-type: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        #salidas .contenido-texto ul li {
+            background: white;
+            padding: 1.5rem;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        #salidas .contenido-texto ul li strong {
+            display: block;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="barra-navegacion">
+        <a href="index.html" class="marca-nav">
+    <img src="img/logo1.png" alt="Logo IES Sierra de Ronda" class="logo">
+</a>
+        <ul class="enlaces-nav">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="centro.html">El Centro</a></li>
+            <li><a href="oferta.html">Oferta Educativa</a></li>
+            <li><a href="administracion.html">Administración</a></li>
+            <li><a href="orientacion.html">Orientación</a></li>
+            <li><a href="aula_virtual.html">Aula Virtual</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header class="cabecera-pagina">
+        <h1>Departamento de Orientación</h1>
+        <p>Guiando tu futuro académico y profesional</p>
+    </header>
+
+    <div class="contenedor-seccion">
+
+        <!-- 5.1 Departamentos -->
+        <section id="departamentos">
+            <h2 class="titulo-seccion">Departamentos Didácticos</h2>
+            <p class="contenido-texto texto-centrado">Conoce a los responsables de
+                cada área educativa.</p>
+
+            <div class="galeria-rejilla">
+                <div class="tarjeta">
+                    <img src="img/dep_orientacion.jpeg" alt="Departamento de Orientación">
+                    <div class="titulo-tarjeta">Orientación</div>
+                    <div>
+                        <p>Jefe/a de Departamento</p>
+                        <p>orientacion@sierraronda.es</p>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/dep_lengua.jpg" alt="Departamento de Lengua">
+                    <div class="titulo-tarjeta">Lengua y Literatura</div>
+                    <div>
+                        <p>Jefe/a de Departamento</p>
+                        <p>lengua@sierraronda.es</p>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/dep_matematicas.jpg" alt="Departamento de Matemáticas">
+                    <div class="titulo-tarjeta">Matemáticas</div>
+                    <div>
+                        <p>Jefe/a de Departamento</p>
+                        <p>matematicas@sierraronda.es</p>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/dep_ingles.jpg" alt="Departamento de Inglés">
+                    <div class="titulo-tarjeta">Inglés</div>
+                    <div>
+                        <p>Jefe/a de Departamento</p>
+                        <p>ingles@sierraronda.es</p>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/dep_ciencias.jpg" alt="Departamento de Ciencias">
+                    <div class="titulo-tarjeta">Ciencias Naturales</div>
+                    <div>
+                        <p>Jefe/a de Departamento</p>
+                        <p>ciencias@sierraronda.es</p>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/dep_tecnologia.jpg" alt="Departamento de Tecnología">
+                    <div class="titulo-tarjeta">Tecnología</div>
+                    <div>
+                        <p>Jefe/a de Departamento</p>
+                        <p>tecnologia@sierraronda.es</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5.2 Continuar estudiando -->
+        <section id="estudios">
+            <h2 class="titulo-seccion">Continuar Estudiando</h2>
+            <div class="contenido-texto">
+                <p>Dependiendo de la etapa educativa en la que te encuentres, existen diversas opciones para continuar
+                    tu formación:</p>
+
+                <div class="grid-estudios grid-column">
+                    <div>
+                        <h3>Al finalizar la ESO</h3>
+                        <ul>
+                            <li>Bachillerato (Artes, Ciencias, General, Humanidades)</li>
+                            <li>Ciclos Formativos de Grado Medio</li>
+                            <li>Enseñanzas Artísticas o Deportivas</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3>Al finalizar Bachillerato</h3>
+                        <ul>
+                            <li>Estudios Universitarios (Grados)</li>
+                            <li>Ciclos Formativos de Grado Superior</li>
+                            <li>Enseñanzas Artísticas Superiores</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5.3 Salidas profesionales -->
+        <section id="salidas">
+            <h2 class="titulo-seccion">Salidas Profesionales</h2>
+            <div class="contenido-texto">
+                <p>El mercado laboral ofrece múltiples oportunidades según tu perfil formativo. Desde el Departamento de
+                    Orientación te asesoramos sobre:</p>
+                <br>
+                <ul>
+                    <li>
+                        <strong>Inserción
+                            Laboral</strong>
+                        Estrategias para la búsqueda de empleo, elaboración de currículum y preparación de entrevistas.
+                    </li>
+                    <li>
+                        <strong>Emprendimiento</strong>
+                        Información sobre cómo crear tu propia empresa y recursos para jóvenes emprendedores.
+                    </li>
+                    <li>
+                        <strong>Prácticas en
+                            Empresas</strong>
+                        Oportunidades de Formación en Centros de Trabajo (FCT) y Formación Profesional Dual.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>IES Sierra de Ronda.   <p>Ronda, Málaga</p>
+    </footer>
+
+</body>
+
+</html>

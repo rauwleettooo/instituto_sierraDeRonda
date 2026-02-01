@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Centro - Nuestro Instituto</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* Nav */
+        .barra-navegacion {
+            background: #2c3e50;
+            position: relative;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+        .rejilla-ubicacion {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .rejilla-ubicacion .tarjeta {
+            height: 450px;
+            overflow: hidden;
+        }
+
+        .rejilla-ubicacion iframe,
+        .rejilla-ubicacion img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="barra-navegacion">
+        <a href="index.html" class="marca-nav">
+    <img src="img/logo1.png" alt="Logo IES Sierra de Ronda" class="logo">
+</a>
+        <ul class="enlaces-nav">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="centro.html">El Centro</a></li>
+            <li><a href="oferta.html">Oferta Educativa</a></li>
+            <li><a href="administracion.html">Administración</a></li>
+            <li><a href="orientacion.html">Orientación</a></li>
+            <li><a href="aula_virtual.html">Aula Virtual</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header class="cabecera-pagina">
+        <h1>El Centro</h1>
+        <p>Conoce nuestras instalaciones y nuestra historia</p>
+    </header>
+
+    <div class="contenedor-seccion">
+
+        <!-- 2.1 Aulas -->
+        <section id="aulas">
+            <h2 class="titulo-seccion">Aulas</h2>
+            <p class="contenido-texto">El centro cuenta con una gran variedad de aulas equipadas para diferentes
+                disciplinas.</p>
+
+            <div class="galeria-rejilla">
+                <div class="tarjeta">
+                    <img src="img/aula_salon_actos.png" alt="Salón de Actos">
+                    <div class="titulo-tarjeta">Salón de Actos</div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/aula_sum.png" alt="SUM">
+                    <div class="titulo-tarjeta">SUM (Usos Múltiples)</div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/aula_musica.png" alt="Aula de Música">
+                    <div class="titulo-tarjeta">Aula de Música</div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/aula_tecnologia.png" alt="Aula de Tecnología">
+                    <div class="titulo-tarjeta">Aula de Tecnología</div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/aula_laboratorio.png" alt="Laboratorio">
+                    <div class="titulo-tarjeta">Laboratorio</div>
+                </div>
+
+                <div class="tarjeta">
+                    <img src="img/aula_informatica.jpg" alt="Aula de Informática">
+                    <div class="titulo-tarjeta">Aula de Informática</div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/aula_dibujo.jpeg" alt="Aula de Dibujo">
+                    <div class="titulo-tarjeta">Aula de Dibujo</div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/clase.jpeg" alt="Clases">
+                    <div class="titulo-tarjeta">Clases</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2.2 Instalaciones -->
+        <section id="instalaciones">
+            <h2 class="titulo-seccion">Instalaciones</h2>
+            <div class="galeria-rejilla">
+                <div class="tarjeta">
+                    <img src="img/pistas.png" alt="Pistas Polideportivas">
+                    <div class="titulo-tarjeta">Pistas Polideportivas</div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/piscina.jpg" alt="Piscina">
+                    <div class="titulo-tarjeta">Piscina</div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/vestuarios.jpg" alt="Vestuarios">
+                    <div class="titulo-tarjeta">Vestuarios</div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/pabellon.jpg" alt="Pabellón">
+                    <div class="titulo-tarjeta">Pabellón de Usos Múltiples</div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/zonaz_verdes.jpg" alt="Zonas Verdes">
+                    <div class="titulo-tarjeta">Zonas Verdes</div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/huerto.jpg" alt="Huerto">
+                    <div class="titulo-tarjeta">Huerto</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2.3 Historia -->
+        <section id="historia">
+            <h2 class="titulo-seccion">Historia</h2>
+            <div class="contenido-texto">
+                <p>Hace varias décadas, en un pequeño rincón de la ciudad, nacía un modesto instituto
+que llevaba consigo sueños de educación y aprendizaje. En sus inicios, este centro educativo contaba con recursos limitados, aulas sencillas y un puñado de profesores comprometidos que veían en la enseñanza una oportunidad para moldear el futuro de sus estudiantes.<br><br>
+En aquellos primeros años, el instituto luchaba con desafíos económicos y limitaciones
+tecnológicas. Sin embargo, la visión de transformación estaba arraigada en la comunidad
+educativa. A medida que los años transcurrían, los esfuerzos colectivos y la dedicación incansable de profesores, alumnos y padres comenzaron a dar frutos.<br><br>
+Con el advenimiento de la revolución tecnológica, el instituto abrazó la oportunidad
+de integrar la tecnología en sus aulas. Se implementaron laboratorios de computación y
+se introdujeron programas educativos innovadores. Esta decisión estratégica no solo
+enriqueció la experiencia de aprendizaje, sino que también preparó a los estudiantes para
+un mundo que evolucionaba rápidamente.<br><br>
+La comunidad educativa se esforzó por atraer a profesionales destacados y expertos en
+tecnología que compartieran su conocimiento con los alumnos. Se establecieron alianzas
+con empresas locales y se fomentaron programas de pasantías para ofrecer a los estudiantes la oportunidad de aplicar sus conocimientos en entornos del mundo real.<br><br>
+A medida que la reputación del instituto crecía, también lo hacían las inversiones en infraestructura y tecnología. Las aulas se transformaron en espacios colaborativos equipados
+con la última tecnología, desde pizarras interactivas hasta dispositivos móviles para cada
+estudiante. La biblioteca se convirtió en un centro de recursos digital, ofreciendo acceso a
+una vasta cantidad de información en línea.<br><br>
+La excelencia académica y tecnológica del instituto no pasó desapercibida a nivel regional y nacional. Los estudiantes graduados se destacaban en sus campos respectivos,
+muchos de ellos contribuyendo al avance de la tecnología y la innovación. La institución se
+convirtió en un referente en el ámbito educativo, siendo reconocida por sus logros en competiciones académicas y por sus programas pioneros.<br><br>
+Hoy, aquel modesto instituto se erige como un centro educativo de renombre y puntero a nivel tecnológico. Su historia es un testimonio de la dedicación, el esfuerzo y la visión
+de una comunidad que creyó en la transformación a través de la educación. Este instituto
+no solo ha evolucionado con los tiempos, Sino que ha contribuido activamente a dar forma
+al futuro de generaciones de estudiantes, preparándolos para enfrentar los desafíos de un
+mundo cada vez más digital y cambiante.</p>
+                
+            </div>
+        </section>
+
+        <!-- 2.4 Ubicación -->
+        <section id="ubicacion">
+            <h2 class="titulo-seccion">Ubicación</h2>
+            <div class="rejilla-ubicacion">
+                <div class="tarjeta">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d423.3668047611887!2d-5.166882082352806!3d36.75040673166758!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0d31360b6956b1%3A0x150f35b20253d4b8!2sIES%20Mart%C3%ADn%20Rivero!5e0!3m2!1ses!2ses!4v1764589891419!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <div class="titulo-tarjeta">Mapa de Ubicación</div>
+                </div>
+                <div class="tarjeta">
+                    <style></style><img src="img/plano_aereo.jpg" alt="Plano Aéreo">
+                    <div class="titulo-tarjeta">Plano Aéreo</div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>IES Sierra de Ronda</p>
+        <p>Ronda, Málaga</p>
+    </footer>
+
+</body>
+
+</html>

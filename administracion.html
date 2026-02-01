@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administración - Nuestro Instituto</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* Nav */
+        .barra-navegacion {
+            background: #2c3e50;
+            position: relative;
+        }
+
+        /* Texto introducción */
+        .intro-administracion {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        /* Tarjetas internas */
+        .tarjeta-contenido {
+            padding: 1.5rem;
+        }
+
+        .tarjeta-contenido p {
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 1rem;
+        }
+
+        .tarjeta-contenido ul {
+            font-size: 0.9rem;
+            color: #666;
+            list-style-position: inside;
+        }
+
+        /* Sección personal */
+        #personal {
+            margin-top: 4rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="barra-navegacion">
+        <a href="index.html" class="marca-nav">
+    <img src="img/logo1.png" alt="Logo IES Sierra de Ronda" class="logo">
+</a>
+        <ul class="enlaces-nav">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="centro.html">El Centro</a></li>
+            <li><a href="oferta.html">Oferta Educativa</a></li>
+            <li><a href="administracion.html">Administración</a></li>
+            <li><a href="orientacion.html">Orientación</a></li>
+            <li><a href="aula_virtual.html">Aula Virtual</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header class="cabecera-pagina">
+        <h1>Administración</h1>
+        <p>Gestión y servicios para nuestra comunidad educativa en Ronda</p>
+    </header>
+
+    <div class="contenedor-seccion">
+
+        <div class="contenido-texto intro-administracion">
+            <p>
+                Bienvenidos a la sección administrativa. Nuestro centro, inspirado en la excelencia de instituciones como
+                el IES Martín Rivero y el Colegio Sagrado Corazón, se compromete a ofrecer una gestión eficiente y
+                cercana a las familias de Ronda y la Serranía.
+            </p>
+        </div>
+
+        <div class="galeria-rejilla">
+
+            <!-- Matrículas -->
+            <div class="tarjeta">
+                <img src="img/matriculas.jpg" alt="Matrículas">
+                <div class="titulo-tarjeta">Matrículas</div>
+                <div class="tarjeta-contenido">
+                    <p>Información sobre el proceso de admisión y matriculación para el nuevo curso.</p>
+                    <ul>
+                        <li>Plazos de preinscripción</li>
+                        <li>Documentación necesaria</li>
+                        <li>Calendario oficial</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Becas -->
+            <div class="tarjeta">
+                <img src="img/becas.jpg" alt="Becas y Ayudas">
+                <div class="titulo-tarjeta">Becas</div>
+                <div class="tarjeta-contenido">
+                    <p>Ayudas al estudio y becas disponibles para nuestros alumnos.</p>
+                    <ul>
+                        <li>Beca General del Ministerio</li>
+                        <li>Ayuda 6000</li>
+                        <li>Beca Adriano</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Títulos -->
+            <div class="tarjeta">
+                <img src="img/titulos.jpg" alt="Gestión de Títulos">
+                <div class="titulo-tarjeta">Títulos</div>
+                <div class="tarjeta-contenido">
+                    <p>Trámites para la solicitud y recogida de títulos académicos.</p>
+                    <ul>
+                        <li>Tasas (Modelo 046)</li>
+                        <li>Solicitud de expedición</li>
+                        <li>Autorización de recogida</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Documentación -->
+            <div class="tarjeta">
+                <img src="img/documentacion.jpg" alt="Documentación del Centro">
+                <div class="titulo-tarjeta">Documentación</div>
+                <div class="tarjeta-contenido">
+                    <p>Documentos institucionales y normativos del centro.</p>
+                    <ul>
+                        <li>Plan de Centro</li>
+                        <li>Reglamento de Organización (ROF)</li>
+                        <li>Proyecto Educativo</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Personal -->
+        <section id="personal">
+            <h2 class="titulo-seccion">Personal del Centro</h2>
+            <div class="galeria-rejilla">
+                <div class="tarjeta">
+                    <img src="img/direccion.jpg" alt="Equipo Directivo">
+                    <div class="titulo-tarjeta">Dirección</div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/profesorado.jpg" alt="Claustro de Profesores">
+                    <div class="titulo-tarjeta">Profesorado</div>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/administracion_personal.jpg" alt="Personal de Administración">
+                    <div class="titulo-tarjeta">Administración y Servicios</div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>IES Sierra de Ronda</p>
+        <p>Ronda, Málaga</p>
+    </footer>
+
+</body>
+
+</html>
